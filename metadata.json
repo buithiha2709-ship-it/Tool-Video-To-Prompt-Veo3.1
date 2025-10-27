@@ -1,0 +1,5 @@
+{
+  "name": "Copy of Copy of Video to Veo Prompt Engineer",
+  "description": "An application that analyzes any input video and converts it into a series of detailed scenes and prompts for Google's Veo 3.1 video generation model. It focuses on capturing visual, cinematic, and motion aspects to create optimized prompts.",
+  "requestFramePermissions": []
+}
